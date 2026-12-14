@@ -9,7 +9,7 @@
 	},
 	"devDependencies": {
 		"@rollup/plugin-typescript": "12.3.1",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"parcel": "2.16.4",
 		"rollup": "4.70.1",
 		"ts-loader": "9.6.2",
