@@ -9,10 +9,10 @@
   dependencies:
     "@jridgewell/trace-mapping" "0.3.9"
 
-"@fontsource/noto-sans@5.3.1":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-5.3.1.tgz#217411dd818496ac1a3c3a41e772eb4e99770438"
-  integrity sha512-jCGTbYXOPiAZJXQdxQU9DXhjBxLyfd4htSC8rcy0S7KQg0jsHQ7XfCasA4Uoth4ehDe4r+dhSpFb+Jy7ZRoohA==
+"@fontsource/noto-sans@6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-6.0.0.tgz#470605fdcde5588bcfda76f55c891afee2a324b2"
+  integrity sha512-GQIUNMLKGxMXnGtRVtYgpuaE7rkDj4YhrEQUqUgmZT4k5lMZ/r3O6IxaXJ4YXkFDtTbbEiOoGw4ajhDAYlA0CQ==
 
 "@jridgewell/resolve-uri@^3.0.3":
   version "3.1.2"

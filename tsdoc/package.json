@@ -8,7 +8,7 @@
 		"node": ">= 24"
 	},
 	"devDependencies": {
-		"@fontsource/noto-sans": "5.3.1",
+		"@fontsource/noto-sans": "6.0.0",
 		"@microsoft/tsdoc": "0.17.1",
 		"@types/node": "^26.6.12",
 		"ts-mockito": "2.6.1",
